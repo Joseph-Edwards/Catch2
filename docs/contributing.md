@@ -205,7 +205,7 @@ cover are:
 
 ## Writing code
 
-If want to contribute code, this section contains some simple rules
+If you want to contribute code, this section contains some simple rules
 and tips on things like code formatting, code constructions to avoid,
 and so on.
 
